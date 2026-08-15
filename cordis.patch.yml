@@ -1,0 +1,5 @@
+# Doubao Search MCP bundle: registers the doubao_search tool.
+# The plugin row is enabled by default; remove or set disabled: true to opt out.
+- insert:
+    - id: dsh-doubao-mcp
+      name: dsh-doubao-mcp

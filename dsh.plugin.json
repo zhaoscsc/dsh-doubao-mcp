@@ -1,0 +1,13 @@
+{
+  "name": "dsh-doubao-mcp",
+  "description": "Doubao Search (豆包搜索) MCP tool for DeepSeek Harness",
+  "version": "0.1.0",
+  "entry": {
+    "name": "dsh-doubao-mcp",
+    "inject": [
+      "tools",
+      "credentials",
+      "subprocess"
+    ]
+  }
+}
